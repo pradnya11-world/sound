@@ -1,0 +1,5 @@
+{
+  "name": "Sound Jump Challenge",
+  "description": "A visually attractive 2D sound-controlled endless runner game where you jump by clapping or shouting.",
+  "requestFramePermissions": ["microphone"]
+}
